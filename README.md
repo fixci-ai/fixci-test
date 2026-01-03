@@ -8,3 +8,4 @@ The workflow intentionally fails with a `ReferenceError` to test if FixCI:
 1. Detects the failure
 2. Analyzes the error
 3. Posts a helpful comment with root cause and fix suggestion
+# Testing FixCI
