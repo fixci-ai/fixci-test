@@ -1,0 +1,8 @@
+{
+  "name": "fixci-test",
+  "version": "1.0.0",
+  "description": "Test repository for FixCI",
+  "scripts": {
+    "test": "node test.js"
+  }
+}
